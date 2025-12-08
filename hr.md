@@ -1,3 +1,7 @@
+## Table of content
+
+---
+
 # 1. Introduction & Background
 - [Tell me about yourself](#tell-me-about-yourself)
 - [Walk Me Through Your Resume](#walk-me-through-your-resume)
@@ -11,7 +15,6 @@
 - [Why Did You Select This College?](#why-did-you-select-this-college)
 - [Which Subject Is Your Favorite and Why?](#which-subject-is-your-favorite-and-why)
 - [Tell Me Something You Learned Outside Your Academics](#tell-me-something-you-learned-outside-your-academics)
-
 
 ---
 ---
@@ -30,6 +33,8 @@ I would describe myself as someone who enjoys learning new things, takes respons
 
 I’m interested in this role because it aligns with what I enjoy—solving problems, learning continuously, and contributing to real-world tech projects.
 
+[Back to Table of Contents](#table-of-content)
+
 ---
 
 # Walk Me Through Your Resume
@@ -46,12 +51,16 @@ Apart from academics, I’ve contributed to the ITESA club by organizing technic
 
 Right now, I’m looking for a role where I can apply my technical foundation, work on real-world systems, and continue learning under industry mentors.
 
+[Back to Table of Contents](#table-of-content)
+
 ---
 
 # Family Background
 
 I come from a simple and supportive family. My father works as a rickshaw driver and also manages our small farming work, and my mother is a homemaker. I also have a younger sister.  
 My parents have always encouraged me to stay disciplined, focus on my studies, and work hard. Their support has played a big role in keeping me grounded and motivated.
+
+[Back to Table of Contents](#table-of-content)
 
 ---
 
@@ -61,6 +70,8 @@ Outside academics, I enjoy activities that help me relax and stay balanced.
 I like listening to music, spending time with friends, and travelling whenever I get the chance.  
 I also enjoy watching interesting content online to relax.
 
+[Back to Table of Contents](#table-of-content)
+
 ---
 
 # What Do You Do on Weekends?
@@ -68,6 +79,8 @@ I also enjoy watching interesting content online to relax.
 On weekends, I usually try to keep a good balance between rest and productivity.  
 I spend time with my family and friends, listen to music, and sometimes go out or travel if possible.  
 I also use a small part of my weekend to revise what I learned during the week or plan my upcoming tasks, so I stay consistent without feeling overloaded.
+
+[Back to Table of Contents](#table-of-content)
 
 ---
 
@@ -80,6 +93,8 @@ After coming back home, I take some time to relax—usually listening to music, 
 
 Before sleeping, I review my day and plan the next one so I stay consistent without feeling overloaded. Overall, I try to maintain a healthy balance between academics, learning, and personal time.
 
+[Back to Table of Contents](#table-of-content)
+
 ---
 ---
 
@@ -91,6 +106,8 @@ I chose IT because I’ve always been curious about how applications work behind
 During my school days, I used to wonder how a simple mobile app or website is created, and that curiosity pushed me toward computers and technology.  
 I wanted to learn how to build things on my own—whether websites, tools, or complete applications—so choosing IT felt like the most natural decision for me.
 
+[Back to Table of Contents](#table-of-content)
+
 ---
 
 ## Why Did You Select This College?
@@ -100,6 +117,8 @@ The IT department here is well-structured, and the college provides good exposur
 
 I also preferred this college because of its campus environment and the opportunities it offers for projects, teamwork, and participation in activities like ITESA events and hackathons. Overall, it felt like the right place to grow both academically and personally.
 
+[Back to Table of Contents](#table-of-content)
+
 ---
 
 ## Which Subject Is Your Favorite and Why?
@@ -107,6 +126,8 @@ I also preferred this college because of its campus environment and the opportun
 My favorite subject is Data Structures & Algorithms.  
 I enjoy it because it builds logical thinking and helps me break down complex problems into smaller steps.  
 Practicing DSA has also improved my approach to coding challenges and made me more confident in writing efficient solutions, which helps me in both interviews and project work.
+
+[Back to Table of Contents](#table-of-content)
 
 ---
 
@@ -118,7 +139,8 @@ I explored technologies like React, Spring Boot, MySQL, and JWT authentication t
 These weren’t part of my college syllabus, but learning them independently taught me how to build complete applications, integrate APIs, and understand real-world development practices.  
 It also helped me develop problem-solving, consistency, and the habit of learning things beyond what is taught in class.
 
----
----
+[Back to Table of Contents](#table-of-content)
 
+---
+---
 
