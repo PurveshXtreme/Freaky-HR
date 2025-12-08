@@ -1,1 +1,77 @@
-...
+# 1. Introduction & Background
+- [Tell me about yourself](#tell-me-about-yourself)
+- [Walk Me Through Your Resume](#walk-me-through-your-resume)
+- [Family Background](#family-background)
+- [Hobbies](#hobbies)
+- [What Do You Do on Weekends?](#what-do-you-do-on-weekends)
+- [What Is Your Daily Routine?](#what-is-your-daily-routine)
+
+---
+---
+
+# Tell me about yourself
+
+Good morning sir. My name is Purvesh Jambhulkar, and I’m currently pursuing my B.E. in Information Technology from D.Y. Patil College of Engineering, Pune.
+
+I’ve built a solid foundation in programming and databases, and I’ve applied that through projects like LearnPlay, Zync, Quill.AI, and my UI component library. Working on these helped me understand full-stack development, API integration, and building solutions end-to-end.
+
+To strengthen my logic and problem-solving ability, I regularly practice DSA on LeetCode and GeeksforGeeks.
+
+Along with academics, I’ve been part of the ITESA club, where I helped organize technical events, and also participated in hackathons like the Smart India Hackathon, which improved my communication, teamwork, and adaptability.
+
+I would describe myself as someone who enjoys learning new things, takes responsibility seriously, and stays consistent with whatever I start.
+
+I’m interested in this role because it aligns with what I enjoy—solving problems, learning continuously, and contributing to real-world tech projects.
+
+---
+
+# Walk Me Through Your Resume
+
+Sure sir. I’m currently pursuing my B.E. in Information Technology from D.Y. Patil College of Engineering, Pune, with a CGPA of 8.79. Throughout my degree, I focused on building a strong foundation in programming, databases, and web development.
+
+In terms of technical skills, I work with Java, JavaScript, React, Spring Boot, MySQL, and I also practice problem-solving regularly on LeetCode and GeeksforGeeks.
+
+Regarding my projects, the first one is LearnPlay, a full-stack gamified learning platform where I built a secure backend using Spring Boot, MySQL, and JWT authentication.  
+My second project is Zync, a real-time chat and social feed app using Spring Boot, WebSocket, React, and Redux.  
+I also built Quill.AI, a text-summarization tool using Hugging Face BART, and I published a small UI component library called ZAPI-UI on npm.
+
+Apart from academics, I’ve contributed to the ITESA club by organizing technical workshops and participated in hackathons like the Smart India Hackathon, which improved my teamwork and communication.
+
+Right now, I’m looking for a role where I can apply my technical foundation, work on real-world systems, and continue learning under industry mentors.
+
+---
+
+# Family Background
+
+I come from a simple and supportive family. My father works as a rickshaw driver and also manages our small farming work, and my mother is a homemaker. I also have a younger sister.  
+My parents have always encouraged me to stay disciplined, focus on my studies, and work hard. Their support has played a big role in keeping me grounded and motivated.
+
+---
+
+# Hobbies
+
+Outside academics, I enjoy activities that help me relax and stay balanced.  
+I like listening to music, spending time with friends, and travelling whenever I get the chance.  
+I also enjoy watching interesting content online to relax.
+
+---
+
+# What Do You Do on Weekends?
+
+On weekends, I usually try to keep a good balance between rest and productivity.  
+I spend time with my family and friends, listen to music, and sometimes go out or travel if possible.  
+I also use a small part of my weekend to revise what I learned during the week or plan my upcoming tasks, so I stay consistent without feeling overloaded.
+
+---
+
+# What Is Your Daily Routine?
+
+On a regular day, I prefer keeping a simple and balanced routine.  
+I usually wake up early, get ready, and finish my basic daily chores before leaving for college. During college hours, I attend lectures and work on assignments or ongoing tasks.
+
+After coming back home, I take some time to relax—usually listening to music, talking with friends, or watching something light. Later in the evening, I study or work on my projects for a while, depending on what I’ve planned for the week.
+
+Before sleeping, I review my day and plan the next one so I stay consistent without feeling overloaded. Overall, I try to maintain a healthy balance between academics, learning, and personal time.
+
+---
+---
