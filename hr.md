@@ -21,6 +21,17 @@
 - [Why Didn’t You Do an Internship?](#why-didnt-you-do-an-internship)
 - [What Did You Learn Outside Internships?](#what-did-you-learn-outside-internships)
 
+# 5. Behavioural (Used Heavily in Campus HR Rounds)
+- [Tell Me About a Time You Failed](#tell-me-about-a-time-you-failed)
+- [Tell Me About a Time You Took Initiative](#tell-me-about-a-time-you-took-initiative)
+- [How Do You Handle Stress or Pressure?](#how-do-you-handle-stress-or-pressure)
+- [Tell Me About a Difficult Situation You Faced in a Team](#tell-me-about-a-difficult-situation-you-faced-in-a-team)
+- [Describe a Situation Where You Learned Something Quickly 1](#describe-a-situation-where-you-learned-something-quickly-1)
+- [Describe a Situation Where You Learned Something Quickly 2](#describe-a-situation-where-you-learned-something-quickly-2)
+- [How Do You Handle Feedback or Criticism?](#how-do-you-handle-feedback-or-criticism)
+
+  
+
 
 ---
 ---
@@ -191,4 +202,128 @@ I also learned how to break problems into smaller tasks, read documentation, and
 ---
 ---
 
+# 5. Behavioural (Used Heavily in Campus HR Rounds)
 
+## Table of Contents
+- [Tell Me About a Time You Failed](#tell-me-about-a-time-you-failed)
+- [Tell Me About a Time You Took Initiative](#tell-me-about-a-time-you-took-initiative)
+- [How Do You Handle Stress or Pressure?](#how-do-you-handle-stress-or-pressure)
+- [Tell Me About a Difficult Situation You Faced in a Team](#tell-me-about-a-difficult-situation-you-faced-in-a-team)
+- [Describe a Situation Where You Learned Something Quickly 1](#describe-a-situation-where-you-learned-something-quickly-1)
+- [Describe a Situation Where You Learned Something Quickly 2](#describe-a-situation-where-you-learned-something-quickly-2)
+- [How Do You Handle Feedback or Criticism?](#how-do-you-handle-feedback-or-criticism)
+
+---
+
+## Tell Me About a Time You Failed
+
+“One time I failed was during the early development phase of my LearnPlay project.  
+At that time, I was trying to implement **JWT authentication**, and I underestimated how complex it actually was.  
+Instead of breaking it into smaller steps or discussing it with seniors, I kept trying different things on my own.  
+Because of this, I ended up wasting a lot of time, and the backend was delayed.
+
+I realized that the failure happened because I tried to solve everything myself without asking for guidance or reviewing proper documentation.
+
+To fix this, I changed my approach — I went through the official documentation properly, discussed the workflow with seniors and batchmates, and then implemented the feature step-by-step. After that, things became much smoother.
+
+This experience taught me that failure is fine, but **not learning from it is the real mistake**.  
+Now, whenever I get stuck, I analyze the problem calmly, break it into steps, and ask for help when needed instead of struggling alone.”
+
+[Back to TOC](#table-of-contents)
+
+---
+
+## Tell Me About a Time You Took Initiative
+
+“During the development of **LearnPlay**, our initial plan was only to build fixed quizzes stored in the database.  
+But I felt the platform would become repetitive for users, and it wouldn’t stand out.
+
+So I took the initiative to explore how we could make the quizzes dynamic.  
+I researched different AI APIs, experimented with Spring AI, and found that the **Gemini API** could generate quiz questions based on the topic selected by the user.
+
+I discussed the idea with my teammate, tested a prototype, and then integrated it into the project.  
+This completely changed the experience — instead of static quizzes, users now got **fresh, personalized questions** every time.
+
+Taking this initiative added real value to the project and made it far more engaging.  
+It also helped me learn how to integrate external APIs and think beyond the basic project requirements.”
+
+[Back to TOC](#table-of-contents)
+
+---
+
+## How Do You Handle Stress or Pressure?
+
+“I handle stress and pressure by staying organized and breaking work into manageable steps.  
+During projects and hackathons, deadlines were tight and tasks were complex, so I learned to prioritize based on urgency and importance.
+
+I focus on one task at a time, maintain clear communication with my team, and take short breaks to reset my mind whenever needed.  
+This approach helps me stay calm, maintain productivity, and deliver quality work even in high-pressure situations.”
+
+[Back to TOC](#table-of-contents)
+
+---
+
+## Tell Me About a Difficult Situation You Faced in a Team
+
+“One difficult situation I faced was during an ITESA college event where our team was responsible for handling technical tasks.  
+There was confusion in the team because some members had different understandings of their responsibilities, and the progress slowed down.
+
+Instead of letting the confusion continue, I suggested that we quickly regroup.  
+I took the initiative to bring everyone together, list the pending tasks, and divide responsibilities clearly based on each person’s strengths.  
+I also ensured that we set small deadlines and kept communication open so that no one felt left out or unsure about their part.
+
+Once everyone got clarity, the team started working smoothly again and we completed the event successfully.
+
+This experience taught me that difficult team situations can be resolved with clear communication, proper coordination, and taking responsibility when needed.”
+
+[Back to TOC](#table-of-contents)
+
+---
+
+## Describe a Situation Where You Learned Something Quickly 1
+
+“One situation where I had to learn something quickly was during the development of my LearnPlay project.  
+We needed to implement **JWT authentication**, and initially I didn’t have much experience with it.  
+However, without JWT the backend couldn’t be secured, so it became a priority.
+
+I immediately went through the official Spring Security documentation, watched a few reference guides, and also discussed the workflow with seniors to make sure I was on the right track.  
+Within a short time, I understood how token generation, validation, and filters work, and I implemented the full authentication flow step-by-step.
+
+This experience showed me that with the right focus and willingness to learn, I can pick up new concepts quickly and apply them effectively in real projects.”
+
+[Back to TOC](#table-of-contents)
+
+---
+
+## Describe a Situation Where You Learned Something Quickly 2
+
+“One situation where I had to learn something quickly was during the development of my Zync project.  
+We were handling both chat messages and social feed posts, and the UI state was becoming inconsistent when updates happened.  
+At that time, I wasn’t very familiar with **Redux**, but it became clear that managing global state required a proper state management tool.
+
+So I decided to learn Redux quickly.  
+I went through the official documentation, watched a few reference tutorials, and discussed the basic structure (actions, reducers, store) with seniors to ensure I understood the workflow correctly.  
+Within a short time, I was able to integrate Redux into the project, and the data flow became much more organized and predictable.
+
+This experience taught me that I can pick up new technologies quickly when needed, especially when the project demands a stable and scalable solution.”
+
+[Back to TOC](#table-of-contents)
+
+---
+
+## How Do You Handle Feedback or Criticism?
+
+“I handle feedback and criticism with a positive mindset.  
+I see it as an opportunity to improve rather than something negative.  
+
+For example, during project work and college activities, I have received feedback on my approach or coding style.  
+Instead of taking it personally, I try to understand the reasoning behind it, ask follow-up questions if needed, and then work on improving that area.
+
+I believe feedback helps me see things from another perspective and avoid repeating the same mistakes.  
+So I always try to stay open, listen carefully, and apply the suggestions in my next tasks.  
+This approach has helped me grow both technically and personally.”
+
+[Back to TOC](#table-of-contents)
+
+---
+---
