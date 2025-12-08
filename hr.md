@@ -6,6 +6,13 @@
 - [What Do You Do on Weekends?](#what-do-you-do-on-weekends)
 - [What Is Your Daily Routine?](#what-is-your-daily-routine)
 
+# 2. Academics & College Life
+- [Why Did You Choose IT/Computer Science?](#why-did-you-choose-itcomputer-science)
+- [Why Did You Select This College?](#why-did-you-select-this-college)
+- [Which Subject Is Your Favorite and Why?](#which-subject-is-your-favorite-and-why)
+- [Tell Me Something You Learned Outside Your Academics](#tell-me-something-you-learned-outside-your-academics)
+
+
 ---
 ---
 
@@ -75,3 +82,43 @@ Before sleeping, I review my day and plan the next one so I stay consistent with
 
 ---
 ---
+
+# 2. Academics & College Life
+
+## Why Did You Choose IT/Computer Science?
+
+I chose IT because I’ve always been curious about how applications work behind the scenes and what goes into building them.  
+During my school days, I used to wonder how a simple mobile app or website is created, and that curiosity pushed me toward computers and technology.  
+I wanted to learn how to build things on my own—whether websites, tools, or complete applications—so choosing IT felt like the most natural decision for me.
+
+---
+
+## Why Did You Select This College?
+
+I chose D.Y. Patil College of Engineering because it has a good academic reputation and a strong environment for technical learning.  
+The IT department here is well-structured, and the college provides good exposure through workshops, clubs, and events, which helped me explore practical learning beyond classroom teaching.
+
+I also preferred this college because of its campus environment and the opportunities it offers for projects, teamwork, and participation in activities like ITESA events and hackathons. Overall, it felt like the right place to grow both academically and personally.
+
+---
+
+## Which Subject Is Your Favorite and Why?
+
+My favorite subject is Data Structures & Algorithms.  
+I enjoy it because it builds logical thinking and helps me break down complex problems into smaller steps.  
+Practicing DSA has also improved my approach to coding challenges and made me more confident in writing efficient solutions, which helps me in both interviews and project work.
+
+---
+
+## Tell Me Something You Learned Outside Your Academics
+
+Outside my academics, I’ve learned full-stack development on my own.  
+I explored technologies like React, Spring Boot, MySQL, and JWT authentication through online resources and by working on personal projects like LearnPlay and Zync.  
+
+These weren’t part of my college syllabus, but learning them independently taught me how to build complete applications, integrate APIs, and understand real-world development practices.  
+It also helped me develop problem-solving, consistency, and the habit of learning things beyond what is taught in class.
+
+---
+---
+
+
