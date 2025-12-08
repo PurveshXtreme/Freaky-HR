@@ -63,6 +63,14 @@
 - [What Skills Will Be Most Important in the Next 5 Years?](#what-skills-will-be-most-important-in-the-next-5-years)
 - [If You Are Not Selected Today, What’s Your Next Plan?](#if-you-are-not-selected-today-whats-your-next-plan)
 
+## Table of Contents
+- [Tell me about your achievements](#tell-me-about-your-achievements)
+- [Tell me about a time you handled conflict or disagreement](#tell-me-about-a-time-you-handled-conflict-or-disagreement)
+- [What motivates you?](#what-motivates-you)
+- [What are your salary expectations?](#what-are-your-salary-expectations)
+- [How do you prioritize tasks when multiple deadlines come together?](#how-do-you-prioritize-tasks-when-multiple-deadlines-come-together)
+- [Do your parents support your relocation?](#do-your-parents-support-your-relocation)
+
 
 
 ---
@@ -669,6 +677,93 @@ My long-term goal remains the same — to start my career in the IT industry and
 So, whether it happens today or a little later, I’ll stay focused, keep improving, and prepare myself for the right opportunity.”
 
 [⬆ Back to Top](#9-industry-awareness-campus-hr-loves-these)
+
+---
+---
+
+## Table of Contents
+- [Tell me about your achievements](#tell-me-about-your-achievements)
+- [Tell me about a time you handled conflict or disagreement](#tell-me-about-a-time-you-handled-conflict-or-disagreement)
+- [What motivates you?](#what-motivates-you)
+- [What are your salary expectations?](#what-are-your-salary-expectations)
+- [How do you prioritize tasks when multiple deadlines come together?](#how-do-you-prioritize-tasks-when-multiple-deadlines-come-together)
+- [Do your parents support your relocation?](#do-your-parents-support-your-relocation)
+
+---
+
+# Tell me about your achievements
+
+“One achievement I’m proud of is successfully completing full-stack projects like LearnPlay and Zync, where I handled both backend and frontend responsibilities and delivered complete, working applications.  
+Another achievement was publishing my own React component library, **ZAPI-UI**, on npm. It taught me how real development, versioning, and distribution work.
+
+I’ve also participated in hackathons like the Smart India Hackathon and ITESA events, where I got the opportunity to work in teams and complete tasks under deadlines.  
+Along with this, I’ve maintained a good academic record with a CGPA of 8.79.
+
+Overall, my achievements are a mix of academics, hands-on project experience, and teamwork.”
+
+**[Back to Top](#table-of-contents)**
+
+---
+
+# Tell me about a time you handled conflict or disagreement
+
+“During one of our ITESA events, there was a disagreement in the team about how to structure the event website.  
+Different members had different ideas, and the discussion started slowing down the work.
+
+To avoid delays, I suggested that we list everyone’s ideas, understand the pros and cons, and then choose the approach that was simplest and fastest for the event timeline.  
+We discussed calmly, combined the best parts of each suggestion, and finalised a structure that everyone agreed on.
+
+This experience taught me that most conflicts can be resolved through clear communication, listening patiently, and focusing on the actual goal rather than individual opinions.”
+
+**[Back to Top](#table-of-contents)**
+
+---
+
+# What motivates you?
+
+“What motivates me is the process of learning new things and building something useful out of it.  
+Whenever I work on a project — whether it’s LearnPlay, Zync, or Quill.AI — I enjoy seeing how different parts come together to form a working application.
+
+I also get motivated when I solve problems, understand concepts deeply, and improve my skills step by step.  
+Small progress pushes me to keep going.  
+Being in a good team environment and working on meaningful projects also motivates me to give my best.”
+
+**[Back to Top](#table-of-contents)**
+
+---
+
+# What are your salary expectations?
+
+“As a fresher, I am completely fine with the company’s standard package.  
+My main priority right now is learning, gaining real experience, and contributing to the team.  
+Whatever package the company offers for freshers is acceptable to me.”
+
+**[Back to Top](#table-of-contents)**
+
+---
+
+# How do you prioritize tasks when multiple deadlines come together?
+
+“When multiple tasks come together, I prioritize based on urgency and impact.  
+I first list all tasks, understand their deadlines, and then break them into smaller steps.  
+This helps me see what needs immediate attention and what can be done next.
+
+For example, during project development and college submissions, I often had overlapping deadlines. I focused on the most time-sensitive or high-impact tasks first while keeping the rest planned.  
+I also avoid multitasking because it reduces efficiency — instead, I complete one task properly and then move to the next.
+
+This structured approach helps me stay calm, organized, and productive even during busy periods.”
+
+**[Back to Top](#table-of-contents)**
+
+---
+
+# Do your parents support your relocation?
+
+“Yes sir, my parents are supportive of my career decisions, including relocation.  
+They understand that relocating is a normal part of starting a career in IT and that it provides good exposure and growth.  
+As long as I am learning, growing, and managing my responsibilities well, they are fully supportive.”
+
+**[Back to Top](#table-of-contents)**
 
 ---
 ---
